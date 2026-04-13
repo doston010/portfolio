@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Full Stack Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="#" class="logo">&lt;Dev/&gt;</a>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Hi, I'm <span class="gradient-text">Full Stack Developer</span></h1>
+                    <p class="typing-text">Building modern web applications & digital solutions</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://t.me" target="_blank"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="code-window">
+                        <div class="window-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="window-content">
+                            <pre><code><span class="keyword">const</span> <span class="variable">developer</span> = {
+  <span class="property">name</span>: <span class="string">"Full Stack Dev"</span>,
+  <span class="property">skills</span>: [<span class="string">"React"</span>, <span class="string">"Node.js"</span>, <span class="string">"Python"</span>],
+  <span class="property">passion</span>: <span class="string">"Building amazing apps"</span>
+};</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-stats">
+                    <div class="stat-card glass">
+                        <i class="fas fa-project-diagram"></i>
+                        <h3 class="counter" data-target="6">0</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-card glass">
+                        <i class="fas fa-code"></i>
+                        <h3 class="counter" data-target="10">0</h3>
+                        <p>Technologies</p>
+                    </div>
+                    <div class="stat-card glass">
+                        <i class="fas fa-coffee"></i>
+                        <h3 class="counter" data-target="500">0</h3>
+                        <p>Cups of Coffee</p>
+                    </div>
+                </div>
+                <div class="about-description glass">
+                    <p>I'm a passionate Full Stack Developer with experience in building modern web applications.
+                    I specialize in creating responsive, user-friendly solutions using cutting-edge technologies.</p>
+                    <p>My journey in software development started with curiosity and has grown into a deep passion
+                    for creating impactful digital experiences. I love solving complex problems with elegant solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Online Market -->
+                <div class="project-card glass">
+                    <div class="project-image market-preview">
+                        <div class="preview-content">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="./market/index.html" class="btn btn-small">Live Demo</a>
+                            <a href="https://github.com/YOUR_USERNAME/online-market" target="_blank" class="btn btn-small btn-outline"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3><i class="fas fa-shopping-cart"></i> Online Market</h3>
+                        <div class="tech-stack">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">LocalStorage</span>
+                            <span class="tech-tag">Responsive Design</span>
+                        </div>
+                        <div class="project-features">
+                            <li><i class="fas fa-check"></i> Product Catalog with Categories</li>
+                            <li><i class="fas fa-check"></i> Shopping Cart & Wishlist</li>
+                            <li><i class="fas fa-check"></i> Search & Filter System</li>
+                            <li><i class="fas fa-check"></i> Price Sorting Options</li>
+                            <li><i class="fas fa-check"></i> Product Quick View Modal</li>
+                            <li><i class="fas fa-check"></i> Responsive Mobile Design</li>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Weather App -->
+                <div class="project-card glass">
+                    <div class="project-image weather-preview">
+                        <div class="preview-content">
+                            <i class="fas fa-cloud-sun"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="./weather/index.html" class="btn btn-small">Live Demo</a>
+                            <a href="https://github.com/YOUR_USERNAME/weather-vue" target="_blank" class="btn btn-small btn-outline"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3><i class="fas fa-cloud-sun"></i> WeatherVue</h3>
+                        <div class="tech-stack">
+                            <span class="tech-tag">HTML5 Semantic</span>
+                            <span class="tech-tag">CSS3 Animations</span>
+                            <span class="tech-tag">JavaScript ES6+</span>
+                            <span class="tech-tag">Geolocation API</span>
+                            <span class="tech-tag">Dark Theme</span>
+                            <span class="tech-tag">Glass Morphism</span>
+                            <span class="tech-tag">Responsive Design</span>
+                        </div>
+                        <div class="project-features">
+                            <li><i class="fas fa-check"></i> Real-time Weather Data with Live Updates</li>
+                            <li><i class="fas fa-check"></i> 24-Hour Hourly Forecast with Temperature Trends</li>
+                            <li><i class="fas fa-check"></i> 7-Day Extended Forecast with Precipitation</li>
+                            <li><i class="fas fa-check"></i> UV Index & Air Quality Monitoring</li>
+                            <li><i class="fas fa-check"></i> Sunrise/Sunset Time Calculations</li>
+                            <li><i class="fas fa-check"></i> Moon Phase Display & Tracking</li>
+                            <li><i class="fas fa-check"></i> Multi-City Global Search System</li>
+                            <li><i class="fas fa-check"></i> °C / °F Unit Toggle</li>
+                            <li><i class="fas fa-check"></i> Wind Speed & Direction Analysis</li>
+                            <li><i class="fas fa-check"></i> Atmospheric Pressure & Visibility Data</li>
+                            <li><i class="fas fa-check"></i> Geolocation Auto-Detection</li>
+                            <li><i class="fas fa-check"></i> Mobile Responsive & Touch Friendly</li>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Music Player -->
+                <div class="project-card glass">
+                    <div class="project-image musicplayer-preview">
+                        <div class="preview-content">
+                            <i class="fas fa-headphones"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="./musicplayer/index.html" class="btn btn-small">Live Demo</a>
+                            <a href="https://github.com/YOUR_USERNAME/music-flow" target="_blank" class="btn btn-small btn-outline"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3><i class="fas fa-headphones"></i> MusicFlow</h3>
+                        <div class="tech-stack">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript ES6+</span>
+                            <span class="tech-tag">Audio API</span>
+                            <span class="tech-tag">Dark Theme</span>
+                            <span class="tech-tag">Responsive</span>
+                        </div>
+                        <div class="project-features">
+                            <li><i class="fas fa-check"></i> Spotify-like Interface</li>
+                            <li><i class="fas fa-check"></i> Play/Pause/Next/Prev Controls</li>
+                            <li><i class="fas fa-check"></i> Progress Bar & Volume Control</li>
+                            <li><i class="fas fa-check"></i> Shuffle & Repeat Modes</li>
+                            <li><i class="fas fa-check"></i> Playlist Management</li>
+                            <li><i class="fas fa-check"></i> Queue Sidebar</li>
+                            <li><i class="fas fa-check"></i> Search Songs & Artists</li>
+                            <li><i class="fas fa-check"></i> Like/Unlike Songs</li>
+                            <li><i class="fas fa-check"></i> Browse by Genre</li>
+                            <li><i class="fas fa-check"></i> Mobile Responsive</li>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gym Info -->
+                <div class="project-card glass">
+                    <div class="project-image gyminfo-preview">
+                        <div class="preview-content">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="./gyminfo/index.html" class="btn btn-small">Live Demo</a>
+                            <a href="https://github.com/YOUR_USERNAME/fitlife-gym" target="_blank" class="btn btn-small btn-outline"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3><i class="fas fa-dumbbell"></i> FitLife Gym</h3>
+                        <div class="tech-stack">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript ES6+</span>
+                            <span class="tech-tag">Dark Theme</span>
+                            <span class="tech-tag">Animations</span>
+                            <span class="tech-tag">Responsive</span>
+                        </div>
+                        <div class="project-features">
+                            <li><i class="fas fa-check"></i> 6 Class Types</li>
+                            <li><i class="fas fa-check"></i> Trainer Profiles</li>
+                            <li><i class="fas fa-check"></i> 3 Membership Tiers</li>
+                            <li><i class="fas fa-check"></i> Booking System</li>
+                            <li><i class="fas fa-check"></i> Contact & Newsletter</li>
+                            <li><i class="fas fa-check"></i> Scroll Animations</li>
+                            <li><i class="fas fa-check"></i> Mobile Responsive</li>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Service Plans</h2>
+            <p class="section-subtitle">Choose the perfect plan for your needs</p>
+            <div class="pricing-grid">
+                <div class="pricing-card glass">
+                    <div class="pricing-header">
+                        <i class="fas fa-rocket"></i>
+                        <h3>Basic</h3>
+                        <p class="price">$29<span>/month</span></p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check-circle"></i> Landing Page Design</li>
+                        <li><i class="fas fa-check-circle"></i> Responsive Layout</li>
+                        <li><i class="fas fa-check-circle"></i> Basic SEO Optimization</li>
+                        <li><i class="fas fa-check-circle"></i> 3 Revisions</li>
+                        <li><i class="fas fa-check-circle"></i> Email Support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Get Started</a>
+                </div>
+
+                <div class="pricing-card glass featured">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <i class="fas fa-star"></i>
+                        <h3>Professional</h3>
+                        <p class="price">$79<span>/month</span></p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check-circle"></i> Multi-page Website</li>
+                        <li><i class="fas fa-check-circle"></i> Advanced Animations</li>
+                        <li><i class="fas fa-check-circle"></i> Full SEO Package</li>
+                        <li><i class="fas fa-check-circle"></i> CMS Integration</li>
+                        <li><i class="fas fa-check-circle"></i> Unlimited Revisions</li>
+                        <li><i class="fas fa-check-circle"></i> Priority Support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Get Started</a>
+                </div>
+
+                <div class="pricing-card glass">
+                    <div class="pricing-header">
+                        <i class="fas fa-crown"></i>
+                        <h3>Enterprise</h3>
+                        <p class="price">$149<span>/month</span></p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check-circle"></i> Custom Web Application</li>
+                        <li><i class="fas fa-check-circle"></i> Backend Development</li>
+                        <li><i class="fas fa-check-circle"></i> Database Design</li>
+                        <li><i class="fas fa-check-circle"></i> API Integration</li>
+                        <li><i class="fas fa-check-circle"></i> 24/7 Support</li>
+                        <li><i class="fas fa-check-circle"></i> Maintenance Included</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category glass">
+                    <h3><i class="fas fa-code"></i> Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><i class="fab fa-html5"></i> HTML5</div>
+                        <div class="skill-item"><i class="fab fa-css3-alt"></i> CSS3</div>
+                        <div class="skill-item"><i class="fab fa-js"></i> JavaScript</div>
+                        <div class="skill-item"><i class="fab fa-react"></i> React</div>
+                    </div>
+                </div>
+                <div class="skill-category glass">
+                    <h3><i class="fas fa-server"></i> Backend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><i class="fab fa-node"></i> Node.js</div>
+                        <div class="skill-item"><i class="fab fa-python"></i> Python</div>
+                        <div class="skill-item"><i class="fas fa-database"></i> MongoDB</div>
+                        <div class="skill-item"><i class="fas fa-fire"></i> Firebase</div>
+                    </div>
+                </div>
+                <div class="skill-category glass">
+                    <h3><i class="fas fa-tools"></i> Tools</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><i class="fab fa-git-alt"></i> Git</div>
+                        <div class="skill-item"><i class="fab fa-github"></i> GitHub</div>
+                        <div class="skill-item"><i class="fab fa-docker"></i> Docker</div>
+                        <div class="skill-item"><i class="fas fa-terminal"></i> CLI</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item glass">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>developer@email.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item glass">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+998 XX XXX XX XX</p>
+                        </div>
+                    </div>
+                    <div class="contact-item glass">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Tashkent, Uzbekistan</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form glass">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Full Stack Developer. Built with <i class="fas fa-heart"></i> and lots of <i class="fas fa-coffee"></i></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
